@@ -19,6 +19,7 @@ public partial class Player1 : CharacterBody2D
 		{
 			Velocity = Vector2.Down * Speed;
 		}
+		
 		MoveAndSlide();
 	}
 }
