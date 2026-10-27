@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://b821myv7hqira"]
+
+[ext_resource type="PackedScene" uid="uid://fldk1k3dy5tm" path="res://Scenes/Player1.tscn" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://wlhh1h2fm363" path="res://Scenes/background.tscn" id="1_bo1nx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hb7lp"]
+size = Vector2(1152, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oep68"]
+size = Vector2(64, 640)
+
+[sub_resource type="LabelSettings" id="LabelSettings_hb7lp"]
+font_size = 40
+
+[node name="Node2D" type="Node2D" unique_id=971877394]
+
+[node name="Control" parent="." unique_id=741013455 instance=ExtResource("1_bo1nx")]
+
+[node name="TopWall" type="StaticBody2D" parent="." unique_id=1064106330]
+position = Vector2(576, -32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopWall" unique_id=1663172517]
+shape = SubResource("RectangleShape2D_hb7lp")
+
+[node name="BottomWall" type="StaticBody2D" parent="." unique_id=571005482]
+position = Vector2(576, 672)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomWall" unique_id=702956202]
+shape = SubResource("RectangleShape2D_hb7lp")
+
+[node name="EnemyGoal" type="Area2D" parent="." unique_id=2102077566]
+position = Vector2(-32, 320)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EnemyGoal" unique_id=1667480018]
+shape = SubResource("RectangleShape2D_oep68")
+
+[node name="PlayerGoal" type="Area2D" parent="." unique_id=1840174829]
+position = Vector2(1184, 320)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerGoal" unique_id=242112946]
+shape = SubResource("RectangleShape2D_oep68")
+
+[node name="Player1" parent="." unique_id=938766883 instance=ExtResource("1_8gbba")]
+position = Vector2(128, 320)
+
+[node name="PlayerScore" type="Label" parent="." unique_id=192207365]
+offset_left = 448.0
+offset_right = 512.0
+offset_bottom = 64.0
+text = "0"
+label_settings = SubResource("LabelSettings_hb7lp")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EnemyScore" type="Label" parent="." unique_id=1453227289]
+offset_left = 640.0
+offset_right = 704.0
+offset_bottom = 64.0
+text = "0"
+label_settings = SubResource("LabelSettings_hb7lp")
+horizontal_alignment = 1
+vertical_alignment = 1
