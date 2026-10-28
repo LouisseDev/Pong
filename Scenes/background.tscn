@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://wlhh1h2fm363"]
 
-[node name="Control" type="Control" unique_id=741013455]
+[node name="Background" type="Control" unique_id=741013455]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

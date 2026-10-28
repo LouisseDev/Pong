@@ -8,7 +8,7 @@ size = Vector2(70.95981, 106.812)
 [node name="Player1" type="CharacterBody2D" unique_id=938766883]
 script = ExtResource("1_nlwqd")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=348854443]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1753998564]
 offset_left = -8.0
 offset_top = -64.0
 offset_right = 8.0

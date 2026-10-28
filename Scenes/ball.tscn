@@ -1,12 +1,17 @@
 [gd_scene format=3 uid="uid://de78u6sepvyir"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_bwxuj"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nlwqd"]
+size = Vector2(16, 16)
 
-[node name="Ball" type="RigidBody2D" unique_id=869090864]
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1531859693]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1491442660]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="ColorRect" type="ColorRect" parent="." unique_id=718838881]
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+metadata/_edit_use_anchors_ = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=356262618]
-shape = SubResource("RectangleShape2D_bwxuj")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1868981505]
+shape = SubResource("RectangleShape2D_nlwqd")
+debug_color = Color(0.16290295, 0.6446418, 0, 0.41960785)

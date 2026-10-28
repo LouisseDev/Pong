@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bwg5ophgft0le"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ne65n"]
+size = Vector2(70.95981, 106.812)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1276736480]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=19198838]
+offset_left = -8.0
+offset_top = -64.0
+offset_right = 8.0
+offset_bottom = 64.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1600993625]
+position = Vector2(1.9073485e-06, 3.8146973e-06)
+rotation = 1.5707964
+scale = Vector2(1.8038379, 0.149796)
+shape = SubResource("RectangleShape2D_ne65n")
+debug_color = Color(0.6898196, 0.059403583, 3.85046e-07, 0.41960785)
