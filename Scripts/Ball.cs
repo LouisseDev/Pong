@@ -1,4 +1,3 @@
-
 using Godot;
 // using System;
 
@@ -8,8 +7,9 @@ public partial class Ball : CharacterBody2D
 	public override void _Ready()
 	{
 		var topLeft = new Vector2(-1,1);
-		Velocity = topLeft * 300;
+		Velocity = topLeft * 400;
 	}
+
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{
@@ -18,5 +18,24 @@ public partial class Ball : CharacterBody2D
 		{
 			Velocity = Velocity.Bounce(collision.GetNormal());
 		}
+	}
+
+	// Called when Player scores
+	public void OnPlayerGoalPlayerScore()
+	{
+		Reset();
+	}
+	
+	// Called when Enemy scores
+	public void OnEnemyGoalEnemyScore()
+	{
+		Reset();
+	}
+
+	// Resets Ball Position
+	public void Reset()
+	{
+		Position = new Vector2(576,320);
+		_Ready();
 	}
 }

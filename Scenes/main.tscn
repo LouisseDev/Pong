@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://b821myv7hqira"]
 
 [ext_resource type="PackedScene" uid="uid://fldk1k3dy5tm" path="res://Scenes/Player1.tscn" id="1_8gbba"]
+[ext_resource type="Script" uid="uid://bgfwun48n4vid" path="res://Scripts/PlayerGoal.cs" id="1_jjvhh"]
+[ext_resource type="Script" uid="uid://dym7sfswmgffk" path="res://Scripts/EnemyGoal.cs" id="1_kry3j"]
 [ext_resource type="PackedScene" uid="uid://de78u6sepvyir" path="res://Scenes/ball.tscn" id="2_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://bwg5ophgft0le" path="res://Scenes/enemy.tscn" id="3_8gbba"]
 
@@ -29,12 +31,18 @@ shape = SubResource("RectangleShape2D_hb7lp")
 
 [node name="EnemyGoal" type="Area2D" parent="." unique_id=2102077566]
 position = Vector2(-32, 320)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_kry3j")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="EnemyGoal" unique_id=1667480018]
 shape = SubResource("RectangleShape2D_oep68")
 
 [node name="PlayerGoal" type="Area2D" parent="." unique_id=1840174829]
 position = Vector2(1184, 320)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_jjvhh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerGoal" unique_id=242112946]
 shape = SubResource("RectangleShape2D_oep68")
@@ -67,6 +75,13 @@ position = Vector2(64, 320)
 
 [node name="Ball" parent="." unique_id=869090864 instance=ExtResource("2_bo1nx")]
 position = Vector2(576, 320)
+collision_layer = 3
+collision_mask = 3
 
 [node name="Enemy" parent="." unique_id=1276736480 instance=ExtResource("3_8gbba")]
 position = Vector2(1088, 320)
+
+[connection signal="EnemyScore" from="EnemyGoal" to="Ball" method="OnEnemyGoalEnemyScore"]
+[connection signal="body_entered" from="EnemyGoal" to="EnemyGoal" method="OnEnemyGoalBodyEntered"]
+[connection signal="PlayerScore" from="PlayerGoal" to="Ball" method="OnPlayerGoalPlayerScore"]
+[connection signal="body_entered" from="PlayerGoal" to="PlayerGoal" method="OnPlayerGoalBodyEntered"]
