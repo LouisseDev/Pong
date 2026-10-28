@@ -1,5 +1,5 @@
 using Godot;
-using System;
+// using System;
 
 public partial class Player1 : CharacterBody2D
 {
@@ -7,19 +7,15 @@ public partial class Player1 : CharacterBody2D
 	// public override void _Ready()
 	// {
 	// }
-	private int Speed = 300;
+	private int _speed = 300;
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
+	public void GetInput()
+	{
+		Velocity = Transform.Y * Input.GetAxis("up", "down") * _speed;
+	}
 	public override void _Process(double delta)
 	{
-		if (Input.IsActionPressed("up"))
-		{
-			Velocity = Vector2.Up * Speed;
-		}
-		if (Input.IsActionPressed("down"))
-		{
-			Velocity = Vector2.Down * Speed;
-		}
-		
+		GetInput();
 		MoveAndSlide();
 	}
 }
