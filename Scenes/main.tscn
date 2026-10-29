@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b821myv7hqira"]
 
 [ext_resource type="PackedScene" uid="uid://fldk1k3dy5tm" path="res://Scenes/Player1.tscn" id="1_8gbba"]
+[ext_resource type="Script" uid="uid://rhtki33b8lj6" path="res://Scripts/Main.cs" id="1_21xkr"]
 [ext_resource type="Script" uid="uid://bgfwun48n4vid" path="res://Scripts/PlayerGoal.cs" id="1_jjvhh"]
 [ext_resource type="Script" uid="uid://dym7sfswmgffk" path="res://Scripts/EnemyGoal.cs" id="1_kry3j"]
 [ext_resource type="PackedScene" uid="uid://de78u6sepvyir" path="res://Scenes/ball.tscn" id="2_bo1nx"]
@@ -16,6 +17,7 @@ size = Vector2(64, 640)
 font_size = 40
 
 [node name="Node2D" type="Node2D" unique_id=971877394]
+script = ExtResource("1_21xkr")
 
 [node name="TopWall" type="StaticBody2D" parent="." unique_id=1064106330]
 position = Vector2(576, -32)
