@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://xhrbej3ty1jw"]
+
+[ext_resource type="FontFile" uid="uid://dqiml05n3yrcd" path="res://Assets/ARCADECLASSIC.TTF" id="1_e0onf"]
+
+[node name="HUD" type="Control" unique_id=1855601340]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PlayerScore" type="Label" parent="." unique_id=54368032]
+layout_mode = 0
+offset_left = 384.0
+offset_right = 448.0
+offset_bottom = 65.0
+theme_override_fonts/font = ExtResource("1_e0onf")
+theme_override_font_sizes/font_size = 64
+text = "0"
+horizontal_alignment = 1
+
+[node name="EnemyScore" type="Label" parent="." unique_id=1468393097]
+layout_mode = 0
+offset_left = 704.0
+offset_right = 768.0
+offset_bottom = 65.0
+theme_override_fonts/font = ExtResource("1_e0onf")
+theme_override_font_sizes/font_size = 64
+text = "0"
+horizontal_alignment = 1

@@ -9,6 +9,5 @@ public partial class EnemyGoal : Area2D
 	public void OnEnemyGoalBodyEntered(Node2D body)
 	{
 		EmitSignal(SignalName.EnemyScore);
-		GD.Print("Enemy score :(");
 	}
 }

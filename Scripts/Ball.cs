@@ -20,6 +20,13 @@ public partial class Ball : CharacterBody2D
 		}
 	}
 
+	// Resets Ball Position
+	public void Reset()
+	{
+		Position = new Vector2(576,320);
+		_Ready();
+	}
+
 	// Called when Player scores
 	public void OnPlayerGoalPlayerScore()
 	{
@@ -30,12 +37,5 @@ public partial class Ball : CharacterBody2D
 	public void OnEnemyGoalEnemyScore()
 	{
 		Reset();
-	}
-
-	// Resets Ball Position
-	public void Reset()
-	{
-		Position = new Vector2(576,320);
-		_Ready();
 	}
 }
