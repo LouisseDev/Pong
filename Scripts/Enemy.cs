@@ -8,7 +8,7 @@ public partial class Enemy : CharacterBody2D
 	// {
 	// }
 	private Vector2 ballPos;
-	private int _speed = 300;
+	private int _speed = 400;
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
 	{

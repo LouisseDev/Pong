@@ -7,7 +7,7 @@ public partial class Player1 : CharacterBody2D
 	// public override void _Ready()
 	// {
 	// }
-	private int _speed = 300;
+	private int _speed = 400;
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public void GetInput()
 	{

@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://dym7sfswmgffk" path="res://Scripts/EnemyGoal.cs" id="1_kry3j"]
 [ext_resource type="PackedScene" uid="uid://de78u6sepvyir" path="res://Scenes/ball.tscn" id="2_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://bwg5ophgft0le" path="res://Scenes/enemy.tscn" id="3_8gbba"]
+[ext_resource type="PackedScene" uid="uid://xhrbej3ty1jw" path="res://Scenes/hud.tscn" id="7_6bp64"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hb7lp"]
 size = Vector2(1152, 64)
@@ -61,6 +62,8 @@ collision_mask = 3
 
 [node name="Enemy" parent="." unique_id=1276736480 instance=ExtResource("3_8gbba")]
 position = Vector2(1088, 320)
+
+[node name="HUD" parent="." unique_id=1855601340 instance=ExtResource("7_6bp64")]
 
 [connection signal="EnemyScore" from="EnemyGoal" to="Ball" method="OnEnemyGoalEnemyScore"]
 [connection signal="body_entered" from="EnemyGoal" to="EnemyGoal" method="OnEnemyGoalBodyEntered"]
